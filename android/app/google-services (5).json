@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "382669777562",
+    "project_id": "montirgo-7355c",
+    "storage_bucket": "montirgo-7355c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:382669777562:android:a15d46ecbe21c8f1380d23",
+        "android_client_info": {
+          "package_name": "com.example.montirgo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcjldY1qnF3ksQJC9slQe4-VC2WdC81F8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

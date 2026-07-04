@@ -1,0 +1,62 @@
+name: montirgo
+description: "MontirGo - Aplikasi Layanan Pemanggilan Montir & Pencarian Bengkel Terdekat"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Fonts
+  google_fonts: ^6.3.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Location
+  geolocator: ^13.0.2
+
+  # Network & Images
+  cached_network_image: ^3.4.1
+  http: ^1.2.2
+
+  # Media
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+
+  # UI
+  shimmer: ^3.0.0
+
+  # Local Database
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # Storage (session)
+  shared_preferences: ^2.3.3
+  flutter_map: ^8.3.0
+  latlong2: ^0.9.1
+  mailer: ^7.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/montirgo.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
